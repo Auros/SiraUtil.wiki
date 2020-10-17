@@ -12,7 +12,7 @@ Like many decisions in programming... it depends!
 
 * **Case 2**: I have some experience with programming in C# and or Unity.
 
-- - It ultimately depends on your skill level. If you want your workflow to be easily readable and you're up for a little learning, give Zenject a try!
+- - It ultimately depends on your skill level. If you want your workflow to be easily readable and you're up for some learning, give Zenject a try!
 
 * **Case 3**: I'm an experienced developer who has ample knowledge of Unity.
 
